@@ -16,20 +16,10 @@ Before you submit, make sure:
 Use this format:
 
 ```
-- [Project Name](https://github.com/user/repo) - Short description ending with a period.
+- [Project Name](https://github.com/user/repo)
 ```
 
-Keep descriptions short. One sentence. Don't start with "A" or "An."
-
-Good:
-```
-- [Tambo](https://github.com/tambo-ai/tambo) - React SDK where AI picks which components to render.
-```
-
-Bad:
-```
-- [Tambo](https://github.com/tambo-ai/tambo) - A comprehensive and robust framework for building innovative AI-powered generative user interfaces with streaming capabilities
-```
+Just the link. No descriptions.
 
 ## Pull Request Process
 

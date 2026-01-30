@@ -4,16 +4,10 @@
 
 ## Contents
 
-- [Apps](#apps)
 - [Frameworks](#frameworks)
 - [UI Agents](#ui-agents)
 - [Protocols](#protocols)
-
-## Examples of Generative User Interfaces
-
-- [ChatGPT Apps](https://openai.com/index/introducing-apps-in-chatgpt/)
-- [Claude MCP Apps](https://www.anthropic.com/news/mcp-apps)
-- [Perplexity Labs](https://www.perplexity.ai/hub/blog/introducing-perplexity-labs)
+- [Examples of Generative UI](#examples-of-generative-ui)
 
 ## Frameworks
 
@@ -35,6 +29,12 @@
 - [AG-UI Protocol](https://github.com/ag-ui-protocol/ag-ui)
 - [A2UI](https://github.com/google/A2UI)
 - [MCP Apps](https://modelcontextprotocol.io/docs/extensions/apps)
+
+## Examples of Generative UI
+
+- [ChatGPT Apps](https://openai.com/index/introducing-apps-in-chatgpt/)
+- [Claude MCP Apps](https://www.anthropic.com/news/mcp-apps)
+- [Perplexity Labs](https://www.perplexity.ai/hub/blog/introducing-perplexity-labs)
 
 ## Contributing
 
